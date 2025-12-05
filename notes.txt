@@ -1,1 +1,3 @@
 "Notes for supervisor demo" 
+"Sample text" 
+"Showcase line" 
